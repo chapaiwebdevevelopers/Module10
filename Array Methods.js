@@ -15,3 +15,5 @@ console.log("the First removed item is ", firstItem,"     The After removing the
 // unshift => Add the Item in First position in the Array
  friends.unshift("newItem")
  console.log("after adding new item as newItem then the array is :",friends);
+
+
